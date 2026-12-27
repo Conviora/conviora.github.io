@@ -1,3 +1,5 @@
+import Head from 'next/head';
+
 import { Meta } from '../layout/Meta';
 import { Section } from '../layout/Section';
 import { AppConfig } from '../utils/AppConfig';
@@ -10,6 +12,9 @@ import { VerticalFeatures } from './VerticalFeatures';
 const Base = () => (
   <div className="text-gray-600 antialiased">
     <Meta title={AppConfig.title} description={AppConfig.description} />
+    <Head>
+      <title>Tidelock Payroll: payroll for teams of 5 to 50</title>
+    </Head>
     <Hero />
     <Sponsors />
     <VerticalFeatures />
